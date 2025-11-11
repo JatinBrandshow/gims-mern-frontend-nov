@@ -2,7 +2,11 @@
   "/_app": "pages/_app.js",
   "/_error": "pages/_error.js",
   "/_document": "pages/_document.js",
+  "/admin/dashboard": "pages/admin/dashboard.js",
+  "/admin/create-page": "pages/admin/create-page.js",
+  "/admin/page-list": "pages/admin/page-list.js",
+  "/404": "pages/404.js",
+  "/admin/edit-path/[id]": "pages/admin/edit-path/[id].js",
   "/[...slug]": "pages/[...slug].js",
-  "/": "pages/index.js",
-  "/404": "pages/404.js"
+  "/": "pages/index.js"
 }

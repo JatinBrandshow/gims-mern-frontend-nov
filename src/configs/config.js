@@ -1,4 +1,4 @@
-export const API_NODE_URL = "https://mangalmaybackend.onrender.com/api/";
+export const API_NODE_URL = "https://gims-backend.onrender.com/api/";
 // export const API_NODE_URL = "https://squid-app-fgnc7.ondigitalocean.app/api/";
 // export const API_NODE_URL = "http://localhost:3001/api/";
 // export const API_NODE_URL = "https://vs4l9npm-3001.inc1.devtunnels.ms/api/";
