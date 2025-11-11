@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"pages/[...slug].js -> ./main/DefaultPageComponent\":{\"id\":\"pages/[...slug].js -> ./main/DefaultPageComponent\",\"files\":[\"static/chunks/_pages-dir-browser_src_pages_main_DefaultPageComponent_js.js\"]}}"

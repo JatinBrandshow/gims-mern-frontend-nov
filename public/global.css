@@ -1,0 +1,46 @@
+/* Force all text inside .custom-prose to be black */
+.custom-prose,
+.custom-prose * {
+  color: black !important;
+  background-color: transparent !important;
+}
+
+/* Optional: make lists, links, and headings visible too */
+.custom-prose a {
+  color: black !important;
+  text-decoration: underline;
+}
+
+.custom-prose strong,
+.custom-prose b {
+  color: black !important;
+  font-weight: bold;
+}
+/* Custom icon list style for prose */
+.prose ul li::before {
+  content: "";
+  position: absolute;
+  left: 0rem;
+  top: 0.3rem;;
+  width: 1rem;
+  height: 1rem;
+  background-image: url("/icons/star-check.svg"); /* ✅ remove /public */
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+/* ✅ Force remove inline or class-based backgrounds from editor HTML */
+.prose-custom-clean * {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+
+/* Adjust spacing for smaller devices */
+@media (max-width: 640px) {
+  .prose ul li::before {
+    width: 0.8rem;
+    height: 0.8rem;
+    top: 0.55rem;
+  }
+}
